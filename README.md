@@ -74,3 +74,5 @@ match exactly.
 Port code Apache-2.0; the vendored `upstream/` and the weights
 ([HiDream-ai/HiDream-O1-Image](https://huggingface.co/HiDream-ai/HiDream-O1-Image)) are MIT. The
 weights are not redistributed here.
+
+**How this was built:** This port was written and validated by AI coding agents (Claude Code). I directed the work and reviewed the results as an end user, not as a kernel engineer. Validation steps and measurements are in the blog: https://sunbin.kim/tenstorrent-p100a-hidream-o1-port/ (and the validation routine: https://sunbin.kim/p100a-port-validation-routine/)
